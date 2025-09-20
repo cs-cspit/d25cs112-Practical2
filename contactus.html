@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+  <title>Contact Us - Student Portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff5f5;
+      color: #333;
+    }
+
+    header {
+      background: #c62828;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .contact-section {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(198, 40, 40, 0.15);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .contact-form,
+    .contact-info {
+      flex: 1 1 400px;
+    }
+
+    .contact-section h2 {
+      color: #c62828;
+      margin-top: 0;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button {
+      background-color: #c62828;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    button:hover {
+      background-color: #b71c1c;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 0.95em;
+    }
+
+    .contact-info strong {
+      color: #b71c1c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #c62828;
+      color: white;
+      margin-top: 40px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding: 20px 80px;
+      background-color: transparent;
+
+    }
+
+    .navbar {
+      display: flex;
+      align-items: right;
+      justify-content: space-between;
+    }
+
+    .navbar li {
+      list-style: none;
+      padding: 0px 20px;
+      font-size: 17px;
+      color: red;
+    }
+
+    a {
+      color: red;
+      text-decoration: none;
+    }
+
+    .checkbtn {
+      font-size: 30px;
+      color: red;
+      cursor: pointer;
+      display: none;
+    }
+
+    #check {
+      display: none;
+    }
+
+    @media (max-width: 996px) {
+      .checkbtn {
+        display: block;
+        order: 1;
+        margin-right: 20px;
+      }
+
+      ul {
+        position: fixed;
+        top: 0px;
+        right: -110%;
+        background-color: white;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.3s;
+        overflow: scroll;
+      }
+
+      ul li {
+        margin: 20px 0;
+      }
+
+      ul li a {
+        font-size: 20px;
+      }
+
+      #check:checked~ul {
+        right: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+      <i class="fas fa-bars"></i>
+    </label>
+    <ul class="navbar">
+      <li>
+        <a href="p2.html">Home</a>
+      </li>
+      <li>
+        <a href="aboutus.html">About Us</a>
+      </li>
+      <li>
+        <a href="academic_calendar.html">Academic Calendar</a>
+      </li>
+      <li>
+        <a href="syllabus.html">Syllabus</a>
+      </li>
+      <li>
+        <a href="my_results.html">My Results</a>
+      </li>
+      <li>
+        <a href="fees.html">Pay Fees</a>
+      </li>
+      <li>
+        <a href="circulars.html">Circulars</a>
+      </li>
+      <li>
+        <a href="contactus.html">Contact Us</a>
+      </li>
+      <li>
+        <a href="signin.html">Sign In</a>
+      </li>
+      <li>
+        <a href="signup.html">Sign Up</a>
+      </li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you!</p>
+  </header>
+
+  <div class="container">
+    <div class="contact-section">
+
+      <div class="contact-form">
+        <h2>Send a Message</h2>
+        <form>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Enter subject" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h2>College Information</h2>
+        <p><strong>Student Web Portal Office</strong></p>
+        <p>XYZ Institute of Technology</p>
+        <p>123 College Road, City Name, State – 400001</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> support@studentportal.edu.in</p>
+        <p><strong>Office Hours:</strong> Mon–Fri, 9 AM to 5 PM</p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Student Web Portal. All rights reserved.
+  </footer>
+
+</body>
+
+</html>

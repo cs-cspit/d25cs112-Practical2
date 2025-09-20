@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+  <title>Syllabus - Student Portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff5f5;
+      color: #333;
+    }
+
+    header {
+      background: #c62828;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .syllabus-section {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(198, 40, 40, 0.15);
+    }
+
+    .syllabus-section h2 {
+      color: #c62828;
+      margin-top: 0;
+    }
+
+    .subject-card {
+      background-color: #ffebee;
+      border-left: 5px solid #c62828;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .subject-card h3 {
+      margin-top: 0;
+      color: #b71c1c;
+    }
+
+    .subject-card ul {
+      margin: 10px 0 0 20px;
+    }
+
+    .subject-card ul li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #c62828;
+      color: white;
+      margin-top: 40px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding: 20px 80px;
+      background-color: transparent;
+
+    }
+
+    .navbar {
+      display: flex;
+      align-items: right;
+      justify-content: space-between;
+    }
+
+    .navbar li {
+      list-style: none;
+      padding: 0px 20px;
+      font-size: 17px;
+      color: red;
+    }
+
+    a {
+      color: red;
+      text-decoration: none;
+    }
+
+    .checkbtn {
+      font-size: 30px;
+      color: red;
+      cursor: pointer;
+      display: none;
+    }
+
+    #check {
+      display: none;
+    }
+
+    @media (max-width: 996px) {
+      .checkbtn {
+        display: block;
+        order: 1;
+        margin-right: 20px;
+      }
+
+      ul {
+        position: fixed;
+        top: 0px;
+        right: -110%;
+        background-color: white;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.3s;
+        overflow: scroll;
+      }
+
+      ul li {
+        margin: 20px 0;
+      }
+
+      ul li a {
+        font-size: 20px;
+      }
+
+      #check:checked~ul {
+        right: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+      <i class="fas fa-bars"></i>
+    </label>
+    <ul class="navbar">
+      <li>
+        <a href="p2.html">Home</a>
+      </li>
+      <li>
+        <a href="aboutus.html">About Us</a>
+      </li>
+      <li>
+        <a href="academic_calendar.html">Academic Calendar</a>
+      </li>
+      <li>
+        <a href="syllabus.html">Syllabus</a>
+      </li>
+      <li>
+        <a href="my_results.html">My Results</a>
+      </li>
+      <li>
+        <a href="fees.html">Pay Fees</a>
+      </li>
+      <li>
+        <a href="circulars.html">Circulars</a>
+      </li>
+      <li>
+        <a href="contactus.html">Contact Us</a>
+      </li>
+      <li>
+        <a href="signin.html">Sign In</a>
+      </li>
+      <li>
+        <a href="signup.html">Sign Up</a>
+      </li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Syllabus</h1>
+    <p>Course Outline - Academic Year 2025-2026</p>
+  </header>
+
+  <div class="container">
+    <div class="syllabus-section">
+      <h2>Semester 3 Subjects</h2>
+
+      <div class="subject-card">
+        <h3>Mathematics I</h3>
+        <ul>
+          <li>Limits, Continuity & Differentiation</li>
+          <li>Integration & Applications</li>
+          <li>Matrices and Determinants</li>
+          <li>Probability and Statistics Basics</li>
+        </ul>
+      </div>
+
+      <div class="subject-card">
+        <h3>Physics I</h3>
+        <ul>
+          <li>Kinematics and Dynamics</li>
+          <li>Work, Energy, and Power</li>
+          <li>Thermodynamics</li>
+          <li>Waves and Oscillations</li>
+        </ul>
+      </div>
+
+      <div class="subject-card">
+        <h3>Computer Fundamentals</h3>
+        <ul>
+          <li>History and Basics of Computers</li>
+          <li>Number Systems & Logic Gates</li>
+          <li>Operating Systems Overview</li>
+          <li>Introduction to Programming</li>
+        </ul>
+      </div>
+
+      <div class="subject-card">
+        <h3>Communication Skills</h3>
+        <ul>
+          <li>Verbal & Non-Verbal Communication</li>
+          <li>Group Discussions & Presentations</li>
+          <li>Business Email Writing</li>
+          <li>Listening & Interview Skills</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Student Web Portal. All rights reserved.
+  </footer>
+
+</body>
+
+</html>
